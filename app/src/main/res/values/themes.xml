@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- the UI is entirely Compose, so the platform theme only has to provide a black window behind the simulation -->
+	<style name="AppTheme" parent="android:Theme.DeviceDefault.NoActionBar">
+		<item name="android:windowBackground">@android:color/black</item>
+	</style>
+</resources>

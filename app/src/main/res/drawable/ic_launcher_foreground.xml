@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+	android:width="108dp"
+	android:height="108dp"
+	android:viewportWidth="108"
+	android:viewportHeight="108">
+	<!-- star -->
+	<path
+		android:fillColor="#FFD700"
+		android:pathData="M54,44 a10,10 0 1,0 0,20 a10,10 0 1,0 0,-20z" />
+	<path
+		android:fillColor="#FFEB3B"
+		android:fillAlpha="0.6"
+		android:pathData="M54,47 a7,7 0 1,0 0,14 a7,7 0 1,0 0,-14z" />
+	<!-- orbits -->
+	<path
+		android:strokeColor="#FFFFFF"
+		android:strokeWidth="1.5"
+		android:strokeAlpha="0.3"
+		android:fillColor="#00000000"
+		android:pathData="M54,38 a16,16 0 1,0 0,32 a16,16 0 1,0 0,-32z" />
+	<path
+		android:strokeColor="#FFFFFF"
+		android:strokeWidth="1.5"
+		android:strokeAlpha="0.3"
+		android:fillColor="#00000000"
+		android:pathData="M54,32 a22,22 0 1,0 0,44 a22,22 0 1,0 0,-44z" />
+	<!-- inner planet -->
+	<path
+		android:fillColor="#4FC3F7"
+		android:pathData="M69,54 a3,3 0 1,0 0,6 a3,3 0 1,0 0,-6z" />
+	<!-- outer planet -->
+	<path
+		android:fillColor="#66BB6A"
+		android:pathData="M70,35 a3.5,3.5 0 1,0 0,7 a3.5,3.5 0 1,0 0,-7z" />
+</vector>

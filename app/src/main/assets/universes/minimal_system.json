@@ -1,0 +1,50 @@
+{
+	"name": "Minimal system",
+	"referenceBody": "Star",
+	"gravityConstant": 1,
+	"timeUnit": 1,
+	"bodies": [
+		{
+			"name": "Star",
+			"radius": 60,
+			"mass": 10000,
+			"color": "#FFFF00",
+			"position": {
+				"x": 0,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": -0.5
+			}
+		},
+		{
+			"name": "Planet",
+			"radius": 20,
+			"mass": 1000,
+			"color": "#0000FF",
+			"position": {
+				"x": 400,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 5
+			}
+		},
+		{
+			"name": "Moon",
+			"radius": 5,
+			"mass": 1,
+			"color": "#FF8888",
+			"position": {
+				"x": 440,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 10
+			}
+		}
+	]
+}

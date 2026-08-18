@@ -1,0 +1,49 @@
+{
+	"name": "Figure 8",
+	"gravityConstant": 1,
+	"timeUnit": 100,
+	"bodies": [
+		{
+			"name": "Red",
+			"radius": 16,
+			"mass": 1,
+			"color": "#FF6B6B",
+			"position": {
+				"x": -242.5,
+				"y": 60.77
+			},
+			"velocity": {
+				"x": 0.02949,
+				"y": 0.02735
+			}
+		},
+		{
+			"name": "Blue",
+			"radius": 16,
+			"mass": 1,
+			"color": "#4ECDC4",
+			"position": {
+				"x": 242.5,
+				"y": -60.77
+			},
+			"velocity": {
+				"x": 0.02949,
+				"y": 0.02735
+			}
+		},
+		{
+			"name": "Yellow",
+			"radius": 16,
+			"mass": 1,
+			"color": "#FFE66D",
+			"position": {
+				"x": 0,
+				"y": 0
+			},
+			"velocity": {
+				"x": -0.05898,
+				"y": -0.05469
+			}
+		}
+	]
+}

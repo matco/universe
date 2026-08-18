@@ -1,0 +1,49 @@
+{
+	"name": "Three bodies",
+	"gravityConstant": 1,
+	"timeUnit": 4,
+	"bodies": [
+		{
+			"name": "Red",
+			"radius": 20,
+			"mass": 105,
+			"color": "#FF6B6B",
+			"position": {
+				"x": -388,
+				"y": 97
+			},
+			"velocity": {
+				"x": 0.235,
+				"y": 0.220
+			}
+		},
+		{
+			"name": "Blue",
+			"radius": 20,
+			"mass": 95,
+			"color": "#4ECDC4",
+			"position": {
+				"x": 388,
+				"y": -100
+			},
+			"velocity": {
+				"x": 0.230,
+				"y": 0.212
+			}
+		},
+		{
+			"name": "Yellow",
+			"radius": 20,
+			"mass": 100,
+			"color": "#FFE66D",
+			"position": {
+				"x": 5,
+				"y": -3
+			},
+			"velocity": {
+				"x": -0.466,
+				"y": -0.432
+			}
+		}
+	]
+}

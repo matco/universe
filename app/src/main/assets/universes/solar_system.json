@@ -1,0 +1,148 @@
+{
+	"name": "Solar system",
+	"referenceBody": "Sun",
+	"gravityConstant": 6.6743e-11,
+	"timeUnit": 86400,
+	"bodies": [
+		{
+			"name": "Sun",
+			"radius": 696340000,
+			"mass": 1.989e30,
+			"color": "#FFFF00",
+			"position": {
+				"x": 0,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "Mercury",
+			"radius": 2439700,
+			"mass": 3.285e23,
+			"color": "#AAAAAA",
+			"position": {
+				"x": 5.791e10,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 47870
+			}
+		},
+		{
+			"name": "Venus",
+			"radius": 6051800,
+			"mass": 4.867e24,
+			"color": "#E6C29A",
+			"position": {
+				"x": 1.082e11,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 35020
+			}
+		},
+		{
+			"name": "Earth",
+			"radius": 6371000,
+			"mass": 5.972e24,
+			"color": "#0000FF",
+			"position": {
+				"x": 1.496e11,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 29780
+			}
+		},
+		{
+			"name": "Moon",
+			"radius": 1737400,
+			"mass": 7.342e22,
+			"color": "#888888",
+			"position": {
+				"x": 1.499844e11,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 30802
+			}
+		},
+		{
+			"name": "Mars",
+			"radius": 3389500,
+			"mass": 6.39e23,
+			"color": "#FF0000",
+			"position": {
+				"x": 2.279e11,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 24077
+			}
+		},
+		{
+			"name": "Jupiter",
+			"radius": 69911000,
+			"mass": 1.898e27,
+			"color": "#FFA500",
+			"position": {
+				"x": 7.785e11,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 13070
+			}
+		},
+		{
+			"name": "Saturn",
+			"radius": 58232000,
+			"mass": 5.683e26,
+			"color": "#FFD700",
+			"position": {
+				"x": 1.432e12,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 9690
+			}
+		},
+		{
+			"name": "Uranus",
+			"radius": 25362000,
+			"mass": 8.681e25,
+			"color": "#00FFFF",
+			"position": {
+				"x": 2.867e12,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 6810
+			}
+		},
+		{
+			"name": "Neptune",
+			"radius": 24622000,
+			"mass": 1.024e26,
+			"color": "#4169E1",
+			"position": {
+				"x": 4.515e12,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 5430
+			}
+		}
+	]
+}

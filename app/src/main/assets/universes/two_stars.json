@@ -1,0 +1,77 @@
+{
+	"name": "Two stars",
+	"gravityConstant": 1,
+	"timeUnit": 0.5,
+	"bodies": [
+		{
+			"name": "Alpha",
+			"radius": 40,
+			"mass": 60000,
+			"color": "#FF8800",
+			"position": {
+				"x": -200,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 10
+			}
+		},
+		{
+			"name": "Beta",
+			"radius": 40,
+			"mass": 60000,
+			"color": "#FFFF44",
+			"position": {
+				"x": 200,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": -10
+			}
+		},
+		{
+			"name": "Blue",
+			"radius": 12,
+			"mass": 100,
+			"color": "#4499FF",
+			"position": {
+				"x": 0,
+				"y": 380
+			},
+			"velocity": {
+				"x": 18,
+				"y": 0
+			}
+		},
+		{
+			"name": "Green",
+			"radius": 12,
+			"mass": 100,
+			"color": "#44FF99",
+			"position": {
+				"x": -400,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 23
+			}
+		},
+		{
+			"name": "Red",
+			"radius": 12,
+			"mass": 100,
+			"color": "#FF4499",
+			"position": {
+				"x": 15,
+				"y": 200
+			},
+			"velocity": {
+				"x": 12,
+				"y": 0
+			}
+		}
+	]
+}

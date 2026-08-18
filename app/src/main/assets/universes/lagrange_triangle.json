@@ -1,0 +1,49 @@
+{
+	"name": "Lagrange Triangle",
+	"gravityConstant": 1,
+	"timeUnit": 20,
+	"bodies": [
+		{
+			"name": "Red",
+			"radius": 16,
+			"mass": 1,
+			"color": "#FF6B6B",
+			"position": {
+				"x": 173.21,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 0.05774
+			}
+		},
+		{
+			"name": "Blue",
+			"radius": 16,
+			"mass": 1,
+			"color": "#4ECDC4",
+			"position": {
+				"x": -86.60,
+				"y": 150.00
+			},
+			"velocity": {
+				"x": -0.05000,
+				"y": -0.02887
+			}
+		},
+		{
+			"name": "Yellow",
+			"radius": 16,
+			"mass": 1,
+			"color": "#FFE66D",
+			"position": {
+				"x": -86.60,
+				"y": -150.00
+			},
+			"velocity": {
+				"x": 0.05000,
+				"y": -0.02887
+			}
+		}
+	]
+}

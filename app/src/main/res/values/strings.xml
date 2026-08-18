@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">Universe</string>
+
+	<!-- control panel -->
+	<string name="control_speed_decrease">Decrease speed</string>
+	<string name="control_speed_increase">Increase speed</string>
+	<string name="control_pause">Pause</string>
+	<string name="control_play">Play</string>
+	<string name="control_step_forward">One step forward</string>
+
+	<!-- actions panel -->
+	<string name="action_view_reset">Reset the view</string>
+	<string name="action_universe_reset">Reset the universe to its initial state</string>
+	<string name="action_preferences">Display application preferences</string>
+	<string name="action_load_universe">Load universe</string>
+	<string name="action_select_reference_body">Select reference body</string>
+	<string name="action_toggle_editing">Toggle edit mode</string>
+	<string name="reference_body_none_details">Absolute frame</string>
+	<string name="reference_body_current">Current</string>
+
+	<!-- universe picker -->
+	<string name="universe_details">gravity = %1$s • time unit = %2$s</string>
+	<plurals name="universe_bodies_count">
+		<item quantity="one">%d body</item>
+		<item quantity="other">%d bodies</item>
+	</plurals>
+	<string name="gravity_scientific">%1$s×10^%2$d m³·kg⁻¹·s⁻²</string>
+	<string name="gravity_plain">%1$s m³·kg⁻¹·s⁻²</string>
+	<string name="body_details">mass = %1$s • radius = %2$s</string>
+	<string name="mass_scientific">%1$s×10^%2$d kg</string>
+	<string name="mass_plain">%1$s kg</string>
+	<string name="distance_scientific">%1$s×10^%2$d m</string>
+	<string name="distance_plain">%1$s m</string>
+
+	<string name="speed_label_fast">%dx</string>
+	<string name="speed_label_slow">1/%dx</string>
+
+	<string name="action_reset_sure">Are you sure you want to reset the universe?</string>
+	<string name="action_reset_confirm">Reset</string>
+	<string name="action_reset_dismiss">Cancel</string>
+
+	<!-- toast -->
+	<string name="toast_view_reset">View reset</string>
+	<string name="toast_universe_reset">Universe reset</string>
+	<string name="no_universes_available">No universes available</string>
+
+	<!-- preferences -->
+	<string name="preferences_title">Preferences</string>
+	<string name="preferences_close">Close preferences</string>
+
+	<string name="preferences_use_sounds">Sounds</string>
+	<string name="preferences_use_sounds_summary">Add atmosphere in space! Play a sound on explosion</string>
+	<string name="preferences_use_vibrations">Vibrations</string>
+	<string name="preferences_use_vibrations_summary">Vibrate the device on explosion</string>
+
+	<!-- preferences categories -->
+	<string name="preferences_category_explosions">Explosions</string>
+	<string name="preferences_category_display">Display</string>
+	<string name="preferences_category_debug">Debug</string>
+
+	<!-- preferences - display -->
+	<string name="preferences_display_labels">Display labels</string>
+	<string name="preferences_display_labels_summary">Show body labels</string>
+	<string name="preferences_display_kinematics">Display kinematics</string>
+	<string name="preferences_display_kinematics_summary">Show velocity and acceleration as vectors</string>
+	<string name="preferences_display_background_stars">Display background stars</string>
+	<string name="preferences_display_background_stars_summary">Show background stars in the universe</string>
+	<string name="preferences_orbit_trail_length">Orbit trail length</string>
+	<string name="preferences_orbit_trail_length_summary">Trail points kept per body</string>
+	<string-array name="orbit_trail_length_entries">
+		<item>Hidden</item>
+		<item>100</item>
+		<item>500</item>
+		<item>Max</item>
+	</string-array>
+
+	<!-- preferences - debug -->
+	<string name="preferences_display_fps">Display FPS</string>
+	<string name="preferences_display_fps_summary">Show FPS</string>
+	<string name="preferences_display_pointer_coordinates">Display pointer coordinates</string>
+	<string name="preferences_display_pointer_coordinates_summary">Show pointer coordinates in universe and screen space</string>
+
+	<!-- universe -->
+	<string name="fps_label">FPS: %d</string>
+	<string name="screen_coordinates">Screen: (%.0f, %.0f)</string>
+	<string name="universe_coordinates">Universe: (%s, %s)</string>
+	<string name="reference_body_none">None</string>
+	<string name="acceleration_label">Acceleration: %.2f m.s⁻²</string>
+	<string name="velocity_label">Velocity: %.2f m.s⁻¹</string>
+	<string name="time_elapsed">%1$s %2$s</string>
+	<string name="time_unit_seconds">s</string>
+	<string name="time_unit_minutes">min</string>
+	<string name="time_unit_hours">h</string>
+	<string name="time_unit_days">d</string>
+	<string name="time_unit_years">yr</string>
+	<string name="simulation_overflow">Simulation stopped because one body went too far</string>
+</resources>

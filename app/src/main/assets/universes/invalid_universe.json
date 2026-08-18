@@ -1,0 +1,35 @@
+{
+	"name": "Invalid universe (for testing)",
+	"gravityConstant": 1,
+	"timeUnit": 1,
+	"bodies": [
+		{
+			"name": "Body A",
+			"radius": 60,
+			"mass": 1000,
+			"color": "#FF0000",
+			"position": {
+				"x": 0,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 0
+			}
+		},
+		{
+			"name": "Body B",
+			"radius": 60,
+			"mass": 1000,
+			"color": "#00FF00",
+			"position": {
+				"x": 50,
+				"y": 0
+			},
+			"velocity": {
+				"x": 0,
+				"y": 0
+			}
+		}
+	]
+}

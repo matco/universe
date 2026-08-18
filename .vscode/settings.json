@@ -1,0 +1,9 @@
+{
+	"files.exclude": {
+		".gradle": true,
+		".kotlin": true,
+		".idea": true,
+		"build": true,
+		"app/build": true
+	}
+}
